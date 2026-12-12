@@ -4,7 +4,7 @@
 
 Браузерная профориентационная 2D-игра о первых днях школьника на стажировке у телеком-инженера. Вместо сухого теста на выбор профессии игрок проходит короткую историю и решает три реальные инженерные задачи.
 
-**Играть онлайн (ПК и телефон):** https://little-hackathons.github.io/telecom-intern-mvp/
+**Играть онлайн (ПК и телефон):** https://datskida.github.io/telecom-intern-mvp/
 
 **Презентация проекта:** [смотреть в браузере (PDF)](presentation/za-predelami-vyshki.pdf) · [скачать (PPTX)](presentation/za-predelami-vyshki.pptx)
 
