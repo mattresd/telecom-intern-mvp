@@ -8,6 +8,11 @@
 
 **Презентация проекта:** [смотреть в браузере (PDF)](presentation/za-predelami-vyshki.pdf) · [скачать (PPTX)](presentation/za-predelami-vyshki.pptx)
 
+## Кто что сделал
+
+- [Матвей](https://github.com/DatskiDa) и [Максим](https://github.com/pycckuu225) вместе разрабатывали игру и писали код.
+- [nogcoJlHyx](https://github.com/nogcoJlHyx) написал сценарий и описал концепцию игры и все её механики.
+
 ---
 
 ## Кадры из игры
